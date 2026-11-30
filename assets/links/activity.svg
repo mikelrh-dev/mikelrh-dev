@@ -22,9 +22,9 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <rect x="0" y="0" width="204" height="80" fill="#03040a"/>
 <rect x="0" y="0" width="204" height="80" fill="url(#grid)"/>
 <g class="ln" style="animation-delay:0.49s">
-<path d="M4 12H156L168 24V68H4Z" fill="#00d9ff" fill-opacity=".05"/>
-<path d="M4 12H156L168 24V68H4Z" fill="none" stroke="#00d9ff" stroke-opacity=".55"/>
-<path d="M156 12L168 24" stroke="#00d9ff" stroke-width="2"/>
+<path d="M4 12H192L204 24V68H4Z" fill="#00d9ff" fill-opacity=".05"/>
+<path d="M4 12H192L204 24V68H4Z" fill="none" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M192 12L204 24" stroke="#00d9ff" stroke-width="2"/>
 <g filter="url(#g)" opacity=".5"><rect x="16" y="23" width="18" height="18" rx="3" fill="#00d9ff"/><text x="25.0" y="36.5" text-anchor="middle" font-weight="700" fill="#03040a" style="font-size:11px">#</text></g>
 <rect x="16" y="23" width="18" height="18" rx="3" fill="#00d9ff"/><text x="25.0" y="36.5" text-anchor="middle" font-weight="700" fill="#03040a" style="font-size:11px">#</text>
 <text x="42" y="37" font-weight="700" class="cy" style="font-size:13px">Activity</text>

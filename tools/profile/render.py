@@ -472,7 +472,7 @@ LINKS = [
 ]
 ICONS = json.load(open(HERE / "icons.json"))
 SEG = W // len(LINKS)     # 176 px per button slice
-BTN_W, BTN_GAP = 164, 40  # buttons line up with the text column (x = 52 … 828)
+BTN_W, BTN_GAP = 200, 16  # buttons line up with the text column (x = 52 … 828)
 
 
 def icon_markup(key, x, y, size=18):
@@ -497,7 +497,7 @@ def build_link_button(k):
     key, label, handle, url = LINKS[k]
     h = 80
     x0 = SEG * k                       # this slice's position inside the full-width row
-    lx = X + k * (BTN_W + BTN_GAP) - x0
+    lx = FL + k * (BTN_W + BTN_GAP) - x0
     first, last = k == 0, k == len(LINKS) - 1
     bg0 = FL - x0 if first else 0
     bg1 = FR - x0 if last else SEG

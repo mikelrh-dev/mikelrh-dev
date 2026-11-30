@@ -22,13 +22,13 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <rect x="0" y="0" width="220" height="80" fill="#03040a"/>
 <rect x="0" y="0" width="220" height="80" fill="url(#grid)"/>
 <g class="ln" style="animation-delay:0.41s">
-<path d="M20 12H172L184 24V68H20Z" fill="#00d9ff" fill-opacity=".05"/>
-<path d="M20 12H172L184 24V68H20Z" fill="none" stroke="#00d9ff" stroke-opacity=".55"/>
-<path d="M172 12L184 24" stroke="#00d9ff" stroke-width="2"/>
-<g filter="url(#g)" opacity=".5"><rect x="32" y="23" width="18" height="18" rx="3" fill="#00d9ff"/><text x="41.0" y="36.5" text-anchor="middle" font-weight="700" fill="#03040a" style="font-size:11px">@</text></g>
-<rect x="32" y="23" width="18" height="18" rx="3" fill="#00d9ff"/><text x="41.0" y="36.5" text-anchor="middle" font-weight="700" fill="#03040a" style="font-size:11px">@</text>
-<text x="58" y="37" font-weight="700" class="cy" style="font-size:13px">Email</text>
-<text x="32" y="58" class="dim" style="font-size:10px">contact me</text>
+<path d="M8 12H196L208 24V68H8Z" fill="#00d9ff" fill-opacity=".05"/>
+<path d="M8 12H196L208 24V68H8Z" fill="none" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M196 12L208 24" stroke="#00d9ff" stroke-width="2"/>
+<g filter="url(#g)" opacity=".5"><rect x="20" y="23" width="18" height="18" rx="3" fill="#00d9ff"/><text x="29.0" y="36.5" text-anchor="middle" font-weight="700" fill="#03040a" style="font-size:11px">@</text></g>
+<rect x="20" y="23" width="18" height="18" rx="3" fill="#00d9ff"/><text x="29.0" y="36.5" text-anchor="middle" font-weight="700" fill="#03040a" style="font-size:11px">@</text>
+<text x="46" y="37" font-weight="700" class="cy" style="font-size:13px">Email</text>
+<text x="20" y="58" class="dim" style="font-size:10px">contact me</text>
 </g>
 
 </svg>
