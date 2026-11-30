@@ -220,9 +220,9 @@ PROJECTS = [
     dict(slug="pose-fall-monitor", name="pose-fall-monitor", url="https://github.com/mikelrh-dev/pose-fall-monitor",
          tag="COMPUTER VISION", tagc=GREEN, stars=0, stack="YOLO-Pose · OpenCV · Notebook",
          desc="Fall detection from video with YOLO-Pose and temporal rules on the UR Fall dataset."),
-    dict(slug="portfolio-2026", name="portfolio-2026", url="https://github.com/mikelrh-dev/portfolio-2026",
-         tag="WEB", tagc=MAGENTA, stars=0, stack="React · TypeScript · Three.js",
-         desc="Personal portfolio built with React, TypeScript, Vite, Tailwind and Three.js."),
+    dict(slug="nasa-rul-ds02", name="nasa-rul-ds02", url="https://github.com/mikelrh-dev/nasa-rul-ds02",
+         tag="NASA DS02", tagc=MAGENTA, stars=0, stack="Jupyter · RUL · PyTorch",
+         desc="RUL prediction on the NASA DS02 turbofan dataset: features, model comparison and verification."),
 ]
 CARD_H = 200
 
@@ -468,12 +468,11 @@ LINKS = [
     ("github", "GitHub", "@mikelrh-dev", "https://github.com/mikelrh-dev"),
     ("linkedin", "LinkedIn", "in/mikel-romero", "https://www.linkedin.com/in/mikel-romero-homobono-760878337/"),
     ("email", "Email", "contact me", "mailto:mikelromerohomobono@gmail.com"),
-    ("portfolio", "Portfolio", "portfolio-2026", "https://github.com/mikelrh-dev/portfolio-2026"),
     ("activity", "Activity", "contribution city", "https://github.com/mikelrh-dev?tab=overview"),
 ]
 ICONS = json.load(open(HERE / "icons.json"))
 SEG = W // len(LINKS)     # 176 px per button slice
-BTN_W, BTN_GAP = 124, 39  # buttons line up with the text column (x = 52 … 828)
+BTN_W, BTN_GAP = 164, 40  # buttons line up with the text column (x = 52 … 828)
 
 
 def icon_markup(key, x, y, size=18):
@@ -481,7 +480,7 @@ def icon_markup(key, x, y, size=18):
         return (f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="3" fill="{CYAN}"/>'
                 f'<text x="{x + size/2}" y="{y + size - 4.5}" text-anchor="middle" font-weight="700" fill="#03040a" style="font-size:12px">in</text>')
     if key not in ICONS:
-        glyph = {"github": ">_", "email": "@", "portfolio": "{}", "activity": "#"}.get(key, "*")
+        glyph = {"github": ">_", "email": "@", "activity": "#"}.get(key, "*")
         return (f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="3" fill="{CYAN}"/>'
                 f'<text x="{x + size/2}" y="{y + size - 4.5}" text-anchor="middle" font-weight="700" fill="#03040a" style="font-size:11px">{glyph}</text>')
     d = ICONS[key]
