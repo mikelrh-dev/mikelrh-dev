@@ -1,0 +1,61 @@
+{
+  "source": "GitHub GraphQL contributionsCollection + REST users/{user}/repos?sort=pushed",
+  "user": "mikelrh-dev",
+  "total_contributions": 2178,
+  "weeks": 53,
+  "first_active_day": "2025-12-12",
+  "last_active_day": "2026-11-30",
+  "fetched_at": "2026-11-30T13:17:18",
+  "recent_repos": [
+    {
+      "name": "observacion-telemetria",
+      "language": null,
+      "pushed": "2026-11-30T09:12:45Z"
+    },
+    {
+      "name": "mikelrh-dev",
+      "language": "Python",
+      "pushed": "2026-11-29T12:17:58Z"
+    },
+    {
+      "name": "pose-fall-monitor",
+      "language": "Jupyter Notebook",
+      "pushed": "2026-11-28T18:00:42Z"
+    },
+    {
+      "name": "bigdata-vivienda-euskadi",
+      "language": "Python",
+      "pushed": "2026-11-20T13:12:11Z"
+    },
+    {
+      "name": "nasa-rul-ds02",
+      "language": "Jupyter Notebook",
+      "pushed": "2026-11-20T12:57:04Z"
+    },
+    {
+      "name": "truecopy",
+      "language": "Python",
+      "pushed": "2026-10-12T11:50:41Z"
+    },
+    {
+      "name": "mikelrh-dev.github.io",
+      "language": "HTML",
+      "pushed": "2026-10-05T10:22:45Z"
+    },
+    {
+      "name": "portfolio-2026",
+      "language": "TypeScript",
+      "pushed": "2026-10-05T10:22:05Z"
+    },
+    {
+      "name": "liveInterviewRAG",
+      "language": "Python",
+      "pushed": "2026-10-05T10:16:28Z"
+    },
+    {
+      "name": "fraud-detector",
+      "language": "Python",
+      "pushed": "2026-10-05T07:53:16Z"
+    }
+  ]
+}
