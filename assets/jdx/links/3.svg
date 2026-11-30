@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="70" viewBox="0 0 176 70" role="img" aria-labelledby="t d">
+<title id="t">Email</title><desc id="d">Email</desc>
+<style>@font-face{font-family:'JBM';font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAABx0ABAAAAAAQ9AAABwUAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkwbHhymJAZgP1NUQVReAIEwEQgKz1y9QwuCAAABNgIkA4N8BCAFhD4HIAwHG6E4E+4wbBwANChnTxQlizIw+68S6CGqe8J6ilbLoMRQio3b2HXPOAOkhV7yMbC00j8+SDksf2H85TaEM0do7JPcH/ht/p97wQBzilioGCBGIVHCvbRYeC28BqAYYMWy3EtXLko3n4u/uReuXblyr8L9+Wqv9lb9WiGeX6PNky+6d6FdQvtlPGlI4pWmoUEJpEIiUZpYaGK7y/P8n+y+BZ2GIQYccDSCCMNJkmBFkW6/98it5UoFjKztK8bWtk7o/VUE/H748W7WDKzOC2dmlUllX5KwAqw7aUjLtmZn0pqUUvv/2TTb+bs75y/r9p11BGEsmg2CX6pLU6aa2V1ltTs79uqkc2TJB8CGkBQaU17kkBzkitgQAl8AK4IK6PWp8lIBVW36liFkzPQShC5sY/gNjh+r5vxf3UzPvCtWllJCCXliXbtffcn2f/gjwooNHbDUl+sDAoA3918OFDoIARAYGBCYmBBChEAIEwaBhQUhUiQEtmgIsbgQeHgQEADo6ZaXruQWgydUSMzOSia2zfcE+lJFi727FXxJhl48X8wG1pXIYYO/VDeVsq1HdXR9KdT7d5u7IfnWaa8F7tJW2wzsuQhLiDXQ18JrQtqyb7cbNLzwJUCQYKFY2GLEiZcgSSo+AREJGQUVDR2DbDnyFChUpEQZUqVqNjXqNHJp1qpdp2695llgkSWWWWGV18++Acx52NvtN2zW4YSlJ7Fe+H+3Fvm3+tv8niw/w2nsXCw8Ofh+n2/N7hkzGdPdZ2D0dZyhNw9yKEdy/7s/6D/0iT7Wt/c3Oq+HNbPbobZTuLwxU0tvjIbS79Tp2ld7a1wNKBfK+2W4CAoXxl8z3fPPPJ0/zu/mvbkvL8i2TGRJTsy+nuDxNU2l0+lAeiMtSblJ2X9IMYkR/4z34qdxPO6Nm2JNLJ7u7jGRMd3d/gz3wqfhQhgOA2FRaPU/fdr7vNVZjlJu29d22g5bvy0xh5XqbZ3UXq1UOvJEpmRSxqRdaqRYQqACgOAJQjIUJjoIVEQoKKRC8cUdQTAjmTByWgSUJCmQvMpcFG6tRMV9GUocehQYMnW5NcA6iKABwiQDDL1PyOZqpFrBHZRK2H56+DfUfQkF5OAmEi3q+tWStih0UJYoqnFBwSIfiIoaH5svFODyc2bIIFbqgFOeXJlufQ50MAcTuM0uo/6ahjuAzZj5lhxwORmOL71iuQpslQ7Q5WTZlIVYCNnu2qvR6A0ligUvQJGWu8dyo1ouiTj+d+vyQReqd+WdvpTEbTKfgHTjPtOUv20C0gUA+wJA5isoc7KzceuRmb/6m6LzePd9uRnSXux/jgTOCbPdtiyOtc7KFktkOXQOGM/0tLpQsfZuPKGZ9lvnA2v/OhLYxKij47nFoFsPRBmKMt54Wg+OZ2ZjGj0oYZMb1YuaFbrvub4AbTsQZTg2xPlS68KxxuSC0YWjdTKjRrOjGufHbtD2A1mGgz0J22zSOnAEILnxKtI6xveZPmPWGKMD+6+7IW72pftm+pdYhhJw+hcVCGWjN1X5jljsh8zyqdomOfYYcTm0rzCe6Yi1pfZroAlLt9BF1qbaNtxSqXAoYXEu6N7gdbYyIrGj2fav5wQNuVF7ZAyz3bHUH0/7eL8faxMwro/rjtQoHHrAWtvrjf1eD2FbZbYlVfbbg2YBKPNKfHyzNIvMbT8UWEnej0+ipbZhWa0S1Rbhl6B6USnPWlG6l7D+H5KRtPKoXjYGTSPAwrTiY2gmnMT2up2eU0rbGUvG/emMarNxlf20FE9VTYRHVS0MsypUQlSbTUAipIbQ... [truncated]
+text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}.fainter{fill:#484f58}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.ln{animation:fadein .35s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+@keyframes type{from{width:0}}
+@keyframes flicker{0%{opacity:0}10%{opacity:1}14%{opacity:.2}22%{opacity:1}30%{opacity:.4}40%,100%{opacity:1}}
+@keyframes gm{0%,92%,100%{transform:translate(0,0)}93%{transform:translate(5px,-1px)}95%{transform:translate(-3px,1px)}97%{transform:translate(2px,0)}}
+@keyframes gc{0%,92%,100%{transform:translate(0,0)}93%{transform:translate(-5px,1px)}95%{transform:translate(4px,-1px)}97%{transform:translate(-2px,0)}}
+.typing{animation:type .7s steps(8) .3s both}
+.name{animation:flicker .9s linear 1.1s both}
+.gm{animation:gm 6s linear 2s infinite}.gc{animation:gc 6s linear 2s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+text{font-family:JBM,ui-monospace,SFMono-Regular,monospace;fill:#f0fbff}</style>
+<rect width="176" height="70" fill="#03040a"/>
+<rect x="4" y="4" width="168" height="62" rx="3" fill="#11161d" stroke="#3fb950"/>
+<text x="16" y="32" font-size="15" fill="#3fb950">Email</text>
+<text x="16" y="52" font-size="9" fill="#6e7681">email me</text>
+
+</svg>

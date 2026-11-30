@@ -1,7 +1,7 @@
 {
   "source": "GitHub GraphQL contributionsCollection + REST users/{user}/repos?sort=pushed",
   "user": "mikelrh-dev",
-  "total_contributions": 2178,
+  "total_contributions": 2179,
   "weeks": 53,
   "first_active_day": "2025-12-12",
   "last_active_day": "2026-11-30",
@@ -57,5 +57,7 @@
       "language": "Python",
       "pushed": "2026-10-05T07:53:16Z"
     }
-  ]
+  ],
+  "busiest_day_count": 217,
+  "active_days": 366
 }

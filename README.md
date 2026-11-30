@@ -1,62 +1,35 @@
-<div align="center">
-
-<img src="assets/console-header.svg" width="100%" alt="mikel@barakaldo: whoami, Mikel Romero Homobono, exploring Data/ML opportunities">
-
-</div>
-
-## About
-
-Technology is an endless rabbit hole: pull one thread and new branches appear, sooner or later they connect.
-
-DAM in Multiplatform Application Development, specialised in AI and Big Data (Tartanga, 2024-2026). I work with Python, FastAPI and ML models. I'm particularly interested in taking RAG systems and local LLMs into services people actually use.
-
-Looking to join a data or ML team. I can contribute to data pipelines, APIs and RAG applications.
-
-[See projects](#projects) · [LinkedIn](https://www.linkedin.com/in/mikel-romero-homobono-760878337/) · [Email](mailto:mikelromerohomobono@gmail.com)
-
-## What I'm building
-
-| Repo | Language | Last push |
-|---|---|---|
-| [observacion-telemetria](https://github.com/mikelrh-dev/observacion-telemetria) | not specified | 2026-11-30 |
-| [pose-fall-monitor](https://github.com/mikelrh-dev/pose-fall-monitor) | Jupyter Notebook | 2026-11-28 |
-| [bigdata-vivienda-euskadi](https://github.com/mikelrh-dev/bigdata-vivienda-euskadi) | Python | 2026-11-20 |
-| [nasa-rul-ds02](https://github.com/mikelrh-dev/nasa-rul-ds02) | Jupyter Notebook | 2026-11-20 |
-
-Dates from `gh api users/mikelrh-dev/repos?sort=pushed` on 2026-11-30. Snapshot: `assets/activity-snapshot.json`.
-
-## Projects
-
-**[liveInterviewRAG](https://github.com/mikelrh-dev/liveInterviewRAG)** · Voice interviewer with STT → RAG → LLM → TTS, phrase-by-phrase SSE streaming and a reactive 3D avatar.
-
-**[fraud-detector](https://github.com/mikelrh-dev/fraud-detector)** · Three-layer fraud detection: rules, XGBoost and context, with SHAP explanations and report drafts from a local LLM.
-
-**[Reto_Practicas](https://github.com/mikelrh-dev/Reto_Practicas)** · Velneo ERP for CEESA with real-time stock, tax and traceability.
-
-[React + TypeScript portfolio](https://github.com/mikelrh-dev/portfolio-2026)
-
-## Activity
-
-<img src="assets/activity-heatmap.svg" width="100%" alt="Heatmap of 2,178 real contributions between 2025-12-12 and 2026-11-30">
-
-2,178 contributions between 2025-12-12 and 2026-11-30, across 53 weeks. From GitHub GraphQL `contributionsCollection`, with source and date in `assets/activity-snapshot.json`.
-
-## Stack
-
-Python · FastAPI · scikit-learn · pandas · NumPy · XGBoost · PyTorch · OpenCV · RAG · local LLMs · Java · Spring · Velneo · PHP · PostgreSQL · MySQL · MongoDB · Git · Linux
-
-<img src="assets/metrics.languages.svg" width="100%" alt="Most used languages, calculated by the GitHub API">
-
-## Education and certifications
-
-- DAM, Tartanga, 2024-2026. Specialised in AI and Big Data.
-- Google x Kaggle, 5-Day AI Agents intensive: prototype to production, multi-agent, ADK, evaluation and security.
-- Anthropic Claude API.
-- Claude Code 101.
-- English B2, Basque B1.
-
-## Contact
-
-[Email](mailto:mikelromerohomobono@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mikel-romero-homobono-760878337/) · [GitHub](https://github.com/mikelrh-dev) · Barakaldo, Spain
-
-Available for new Data/ML opportunities. Reach me by email or LinkedIn.
+<!-- Console layout inspired by jdx/jdx. Data from GitHub API, snapshot 2026-11-30. -->
+<p align="center">
+<picture><img src="./assets/jdx/header.svg" width="100%" align="top" alt="Mikel Romero Homobono (@mikelrh-dev), Software Developer, AI/ML and Data Science"></picture>
+<picture><img src="./assets/jdx/links.svg" width="100%" align="top" alt="Links"></picture>
+<a href="https://github.com/mikelrh-dev"><picture><img src="./assets/jdx/links/1.svg" width="20%" align="top" alt="GitHub"></picture>
+</a><a href="https://www.linkedin.com/in/mikel-romero-homobono-760878337/"><picture><img src="./assets/jdx/links/2.svg" width="20%" align="top" alt="LinkedIn"></picture>
+</a><a href="mailto:mikelromerohomobono@gmail.com"><picture><img src="./assets/jdx/links/3.svg" width="20%" align="top" alt="Email"></picture>
+</a><a href="https://github.com/mikelrh-dev/portfolio-2026"><picture><img src="./assets/jdx/links/4.svg" width="20%" align="top" alt="Portfolio"></picture>
+</a><a href="https://github.com/mikelrh-dev?tab=overview"><picture><img src="./assets/jdx/links/5.svg" width="20%" align="top" alt="Activity"></picture>
+</a>
+<picture><img src="./assets/jdx/activity.svg" width="100%" align="top" alt="Recent activity from the GitHub API"></picture>
+<a href="https://github.com/mikelrh-dev/observacion-telemetria"><picture><img src="./assets/jdx/activity/1.svg" width="100%" align="top" alt="observacion-telemetria last push 2026-11-30"></picture>
+</a><a href="https://github.com/mikelrh-dev/mikelrh-dev"><picture><img src="./assets/jdx/activity/2.svg" width="100%" align="top" alt="mikelrh-dev last push 2026-11-29"></picture>
+</a><a href="https://github.com/mikelrh-dev/pose-fall-monitor"><picture><img src="./assets/jdx/activity/3.svg" width="100%" align="top" alt="pose-fall-monitor last push 2026-11-28"></picture>
+</a><a href="https://github.com/mikelrh-dev/bigdata-vivienda-euskadi"><picture><img src="./assets/jdx/activity/4.svg" width="100%" align="top" alt="bigdata-vivienda-euskadi last push 2026-11-20"></picture>
+</a><a href="https://github.com/mikelrh-dev/nasa-rul-ds02"><picture><img src="./assets/jdx/activity/5.svg" width="100%" align="top" alt="nasa-rul-ds02 last push 2026-11-20"></picture>
+</a>
+<picture><img src="./assets/jdx/stats.svg" width="100%" align="top" alt="GitHub statistics: 2,179 contributions, 53 weeks, 25 repositories, 8 followers"></picture>
+<picture><img src="./assets/jdx/contribution-city.svg" width="100%" align="top" alt="Contribution city: isometric skyline with one building per day, 2,179 contributions, busiest day 217"></picture>
+<picture><img src="./assets/jdx/timeline.svg" width="100%" align="top" alt="Cumulative contributions over 53 weeks"></picture>
+<picture><img src="./assets/jdx/projects.svg" width="100%" align="top" alt="Projects"></picture>
+<a href="https://github.com/mikelrh-dev/liveInterviewRAG"><picture><img src="./assets/jdx/projects/1.svg" width="50%" align="top" alt="Voice interviewer: STT → RAG → LLM → TTS, SSE streaming and a reactive 3D avatar."></picture>
+</a><a href="https://github.com/mikelrh-dev/fraud-detector"><picture><img src="./assets/jdx/projects/2.svg" width="50%" align="top" alt="Three-layer fraud detection: rules, XGBoost and context, with SHAP explanations."></picture>
+</a><a href="https://github.com/mikelrh-dev/Reto_Practicas"><picture><img src="./assets/jdx/projects/3.svg" width="50%" align="top" alt="Velneo ERP for CEESA with real-time stock, tax and traceability."></picture>
+</a><a href="https://github.com/mikelrh-dev/portfolio-2026"><picture><img src="./assets/jdx/projects/4.svg" width="50%" align="top" alt="Personal portfolio built with React, TypeScript, Vite, Tailwind and Three.js."></picture>
+</a>
+<picture><img src="./assets/jdx/education.svg" width="100%" align="top" alt="Education and certifications"></picture>
+<picture><img src="./assets/jdx/education/1.svg" width="100%" align="top" alt="Multiplatform Application Development, specialised in AI and Big Data."></picture>
+<picture><img src="./assets/jdx/education/2.svg" width="100%" align="top" alt="5-Day AI Agents intensive: prototype to production, multi-agent, ADK, evaluation, security."></picture>
+<picture><img src="./assets/jdx/education/3.svg" width="100%" align="top" alt="Claude API certification."></picture>
+<picture><img src="./assets/jdx/education/4.svg" width="100%" align="top" alt="Claude Code 101."></picture>
+<a href="https://github.com/georgekobaidze/georgekobaidze"><picture><img src="./assets/jdx/footer.svg" width="100%" align="top" alt="Connection closed."></picture>
+</a>
+</p>
+<p align="center"><sub>Regenerated by <code>scripts/generate_profile.py</code> (<a href="https://github.com/mikelrh-dev/mikelrh-dev">source</a>). Console design and contribution city inspired by <a href="https://github.com/georgekobaidze/georgekobaidze">Giorgi Kobaidze</a>, used under MIT.</sub></p>
