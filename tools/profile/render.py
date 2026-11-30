@@ -298,12 +298,12 @@ def build_stats(d):
     parts.append(f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> gh stats --user mikelrh-dev</text></g>')
     # row 1 — big tiles
     tw, gap, ty, th = 182, 16, 118, 92
-    t1 = [("TOTAL STARS", fmt(d["stars"]), f"across {d.get('repo_count', 'all')} repos" if d.get("repo_count") else "across all repos"),
+    t1 = [("ACTIVE DAYS", fmt(d["active_days"]), "in the last year"),
           (f"CONTRIBUTIONS {d['year']}", fmt(d["contributions_year"]), f"{fmt(d['contributions_all'])} all time")
           if "contributions_year" in d else   # older data files only have commit counts
           (f"COMMITS {d['year']}", fmt(d["commits_year"]), f"{fmt(d['commits_all'])} all time"),
-          ("PULL REQUESTS", fmt(d["prs"]), f"{fmt(d['prs_merged'])} merged"),
-          ("CURRENT STREAK", f"{d['streak_current']}d", f"longest: {d['streak_longest']} days")]
+          ("PUBLIC REPOS", fmt(d["public_repos"]), "on GitHub"),
+          ("LONGEST STREAK", f"{d['streak_longest']}d", f"current: {d['streak_current']}d")]
     for i, (lab, val, sub) in enumerate(t1):
         parts.append(tile(X + i * (tw + gap), ty, tw, th, lab, val, sub, .25 + i * .08))
     # row 2 — neofetch list + languages
@@ -370,8 +370,8 @@ def build_stats(d):
     text = re.sub(r"<[^>]+>", "", text) + "0123456789,—%.★()d"
     activity = (f"{d['contributions_year']} contributions in {d['year']}, {d['contributions_all']} all time"
                 if "contributions_year" in d else f"{d['commits_year']} commits in {d['year']}, {d['commits_all']} all time")
-    desc = (f"GitHub stats: {d['stars']} total stars; {activity}; "
-            f"{d['prs']} pull requests ({d['prs_merged']} merged); current streak {d['streak_current']} days, longest {d['streak_longest']}; "
+    desc = (f"GitHub stats: {d['active_days']} active days in the last year; {activity}; "
+            f"{d['public_repos']} public repositories; longest streak {d['streak_longest']} days, current {d['streak_current']}; "
             f"{d['followers']} followers; {d['forks']} forks; member since {since:%B %Y}; {d['hackathon_wins']} open issues. "
             "Top languages: " + ", ".join(f"{k} {p*100:.1f}%" for k, p in items) + "."
             + ("" if not t3 else " DEV Community: " + ", ".join(f"{fmt(v)} {lab.lower()}" for lab, v in t3) + "."))
