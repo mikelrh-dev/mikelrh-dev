@@ -1,0 +1,31 @@
+{
+  "updated": "2026-11-30",
+  "year": 2026,
+  "created_at": "2024-09-14T12:00:12Z",
+  "stars": 1,
+  "forks": 0,
+  "followers": 8,
+  "contributions_year": 2174,
+  "contributions_all": 2180,
+  "prs": 0,
+  "prs_merged": 0,
+  "streak_current": 1,
+  "streak_longest": 32,
+  "hackathon_wins": 0,
+  "languages": {
+    "Python": 4,
+    "Jupyter Notebook": 6,
+    "HTML": 5,
+    "Java": 4,
+    "TypeScript": 2,
+    "CSS": 2,
+    "PHP": 1,
+    "Velneo": 1
+  },
+  "repo_stars": {
+    "liveinterviewrag": 0,
+    "fraud-detector": 0,
+    "pose-fall-monitor": 0,
+    "portfolio-2026": 0
+  }
+}
