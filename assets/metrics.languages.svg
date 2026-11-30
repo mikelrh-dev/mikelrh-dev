@@ -22,8 +22,8 @@
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="454.59953766133356" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="454.59953766133356" y="0" width="3.346081133160682" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="457.9456187944942" y="0" width="0.7566149914112897" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="454.59953766133356" y="0" width="3.3460814399571435" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="457.9456191012907" y="0" width="0.756614684614828" height="8" fill="#e34c26"/>
                     <rect mask="url(#languages-bar)" x="458.7022337859055" y="0" width="0.576579464501062" height="8" fill="#f1e05a"/>
                     <rect mask="url(#languages-bar)" x="459.27881325040653" y="0" width="0.3158905225398088" height="8" fill="#3178c6"/>
                     <rect mask="url(#languages-bar)" x="459.59470377294633" y="0" width="0.17320807844891709" height="8" fill="#663399"/>
